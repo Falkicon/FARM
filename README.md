@@ -1,5 +1,8 @@
 # FARM Stack
 
+> [!WARNING]
+> **Deprecated:** This project is no longer maintained. It is kept for reference only, and its dependencies and docs may be out of date. Please don't start new work from it.
+
 ![FARM Stack](README-banner.png)
 
 Modern web application boilerplate combining FAST Element 2.0, Fluent UI Web Components, and Fastify with a focus on developer experience and performance.
